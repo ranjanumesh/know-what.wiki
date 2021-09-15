@@ -6,7 +6,6 @@
 
 # Library
 ## Data Visualization
-D3.js -
+[D3.js](https://d3js.org/) -
 [Learn D3](https://observablehq.com/@d3/learn-d3)
 
-https://d3js.org/
