@@ -1,7 +1,6 @@
-# Licenses
+# Open Source Initiative
 
-## Open Source Initiative
-
+## Licenses
 Berkeley Source Distribution (BSD) licenses are a low restriction type of license for open source software that does not put requirements on redistribution. As a low restriction and requirement license type, BSD licenses are used for the distribution of many freeware, shareware and open source software.
 
 > References
