@@ -6,7 +6,7 @@ For more details visit - https://docs.paloaltonetworks.com/prisma/prisma-cloud/p
 ***
 # Version Control, CI/CD
 > Microsoft Products:
-1.** GitHub/Git**
+1. ** GitHub/Git**
 
 Good Wiki pages - 
 
