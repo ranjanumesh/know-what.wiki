@@ -1,6 +1,7 @@
 # Software
 ## Text & Source Code Editor 
-Notepad ++ : License - GPL-3.0
+1. Notepad ++ : License - GPL-3.0
+2. Visual Studio Code 👍  License - MIT License, Binaries built by Microsoft: Proprietary software[
 
 
 # Library
