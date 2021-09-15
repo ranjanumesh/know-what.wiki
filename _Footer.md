@@ -1,1 +1,1 @@
-# Learn - Remember - Apply
+Learn - Remember - Apply
