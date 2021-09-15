@@ -8,4 +8,5 @@ Berkeley Source Distribution (BSD) licenses are a low restriction type of licens
 https://en.wikipedia.org/wiki/BSD_licenses
 
 [Open Source Definition](https://opensource.org/docs/osd)
+
 [Licenses by Name](https://opensource.org/licenses/alphabetical)
