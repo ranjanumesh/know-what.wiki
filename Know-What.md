@@ -1,6 +1,6 @@
 ###  [Standards Organization](https://en.wikipedia.org/wiki/Standards_organization)
 
-# [Open Standards](https://en.wikipedia.org/wiki/Open_standard)
+## [Open Standards](https://en.wikipedia.org/wiki/Open_standard)
 
 # Open Source Initiative
 
