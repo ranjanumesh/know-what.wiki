@@ -1,4 +1,4 @@
-# [Open Standards](https://en.wikipedia.org/wiki/Open_standard#Comparison_of_definitions)
+# [Open Standards](https://en.wikipedia.org/wiki/Open_standard)
 
 # Open Source Initiative
 
