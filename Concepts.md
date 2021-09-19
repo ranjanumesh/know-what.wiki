@@ -34,7 +34,7 @@ Here is a translation table that defines the addresses based on their leading bi
 
   * **1111** : This class defines addresses between **240.0.0.0** and **255.255.255.255**. Any address that begins with four “1” bits is included in this class.
 
-| Class | Description |
+| Class      | Description |
 | ------| ----------- |
 | Class E | Class E addresses are reserved for future and experimental use, and are largely not used |
 | Class D | Class D addresses are reserved for multi-casting protocols, which allow a packet to be sent to a group of hosts in one movement |
