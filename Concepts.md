@@ -55,7 +55,12 @@ Any computer that is not hooked up to the internet directly (any computer that g
 ### Netmasks and Subnets
 The process of dividing a network into smaller network sections is called **subnetting**. By default, each network has only one subnet, which contains all of the host addresses defined within. A **netmask **is basically a specification of the amount of address bits that are used for the network portion. A **subnet mask** is another netmask within used to further divide the network.
 
-For instance, the address 192.168.0.15 can be expressed like this, in binary:
+For instance, the address `192.168.0.15` can be expressed like this, in binary:
 
 `1100 0000 - 1010 1000 - 0000 0000 - 0000 1111`
 
+As we described above, the network portion for class C addresses is the first 3 octets, or the first 24 bits. Since these are the significant bits that we want to preserve, the netmask would be:
+
+`1111 1111 - 1111 1111 - 1111 1111 - 0000 0000`
+
+This can be written in the normal IPv4 format as `255.255.255.0`
