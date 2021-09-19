@@ -36,7 +36,7 @@ Here is a translation table that defines the addresses based on their leading bi
 
 | Class &nbsp;&nbsp;&nbsp; | Description |
 | ------      | ----------- |
-| Class E <img width=200/>| Class E addresses are reserved for future and experimental use, and are largely not used |
+| Class E <img width=50/>| Class E addresses are reserved for future and experimental use, and are largely not used |
 | Class D  &nbsp;&nbsp;&nbsp;| Class D addresses are reserved for multi-casting protocols, which allow a packet to be sent to a group of hosts in one movement |
 | Class C  &nbsp;&nbsp;&nbsp;| The class C addresses used the first three octets to define the network and the last octet to define hosts within that network |
 | Class B &nbsp;&nbsp;&nbsp;| The class B addresses used the first two octets (the remainder of the first, and the entire second) to define the network and the rest to define the hosts on each network |
