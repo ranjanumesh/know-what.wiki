@@ -34,12 +34,12 @@ Here is a translation table that defines the addresses based on their leading bi
 
   * **1111** : This class defines addresses between **240.0.0.0** and **255.255.255.255**. Any address that begins with four “1” bits is included in this class.
 
-| Class      | Description |
-| ------| ----------- |
-| Class E     | Class E addresses are reserved for future and experimental use, and are largely not used |
-| Class D     | Class D addresses are reserved for multi-casting protocols, which allow a packet to be sent to a group of hosts in one movement |
-| Class C     | The class C addresses used the first three octets to define the network and the last octet to define hosts within that network |
-| Class B     | The class B addresses used the first two octets (the remainder of the first, and the entire second) to define the network and the rest to define the hosts on each network |
+| Class       | Description |
+| ------      | ----------- |
+| Class E      | Class E addresses are reserved for future and experimental use, and are largely not used |
+| Class D      | Class D addresses are reserved for multi-casting protocols, which allow a packet to be sent to a group of hosts in one movement |
+| Class C      | The class C addresses used the first three octets to define the network and the last octet to define hosts within that network |
+| Class B      | The class B addresses used the first two octets (the remainder of the first, and the entire second) to define the network and the rest to define the hosts on each network |
 | Class A | Class A addresses used the remainder of the first octet to represent the network and the rest of the address to define hosts. This was good for defining a few networks with a lot of hosts each |
 
 **Reserved Private Ranges**
