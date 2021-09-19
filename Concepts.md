@@ -50,6 +50,11 @@ There are also some portions of the IPv4 space that are reserved for specific us
 
 Each of the normal classes also have a range within them that is used to designate private network addresses. For instance, for class A addresses, the addresses from **10.0.0.0** to **10.255.255.255** are reserved for private network assignment. For class B, this range is **172.16.0.0** to **172.31.255.255**. For class C, the range of **192.168.0.0** to **192.168.255.255** is reserved for private usage.
 
+Any computer that is not hooked up to the internet directly (any computer that goes through a router or other NAT system) can use these addresses at will.
 
-The process of dividing a network into smaller network sections is called subnetting.
+### Netmasks and Subnets
+The process of dividing a network into smaller network sections is called **subnetting**. By default, each network has only one subnet, which contains all of the host addresses defined within. A **netmask **is basically a specification of the amount of address bits that are used for the network portion. A **subnet mask** is another netmask within used to further divide the network.
+
+For instance, the address 192.168.0.15 can be expressed like this, in binary:
+`1100 0000 - 1010 1000 - 0000 0000 - 0000 1111`
 
