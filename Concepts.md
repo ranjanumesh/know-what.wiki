@@ -1,10 +1,13 @@
 # Network Concepts
 
 ## IPv4 vs IPv6 
+IP addresses allow network resources to be reached through a network interface. Each IP address must be unique on its own network. Networks can be isolated from one another, and they can be bridged and translated to provide access between distinct networks. A system called **Network Address Translation (NAT)**, allows the addresses to be rewritten when packets traverse network borders to allow them to continue on to their correct destination. This allows the same IP address to be used on multiple, isolated networks while still allowing these to communicate with each other if configured correctly.
+
 | IPv4 | IPv6|
 | -----|-----|
 | IPv4 uses a 32-bit address space which provides 4,294,967,296 (2^32) unique addresses, but large blocks are reserved for special networking methods | IPv6 uses a 128-bit address, theoretically allowing 2^128, or approximately 3.4×10^38 addresses. <br />The actual number is slightly smaller, as multiple ranges are reserved for special use or completely excluded from use |
 | IPv4 is a connectionless protocol, and operates on a best-effort delivery model | IPv6 provides other technical benefits in addition to a larger addressing space. In particular, it permits hierarchical address allocation methods that facilitate route aggregation across the internet, and thus limit the expansion of routing tables |
+| Represented generally in decimal dot separated format <br /> ex: 192.68.0.10 | IPv6 is generally written out as eight segments of four hexadecimal digits <br /> ex: 1203:8fe0:fe80:b897:8990:8a7c:99bf:323d or ...:18bc::ff... or   |...:bc:... |
 
 ## Classful Network Architecture vs Classless Inter-Domain Routing
 
@@ -46,6 +49,7 @@ Here is a translation table that defines the addresses based on their leading bi
 There are also some portions of the IPv4 space that are reserved for specific uses. One of the most useful reserved ranges is the loopback range specified by addresses from **127.0.0.0** to **127.255.255.255**. This range is used by each host to test networking to itself.
 
 Each of the normal classes also have a range within them that is used to designate private network addresses. For instance, for class A addresses, the addresses from **10.0.0.0** to **10.255.255.255** are reserved for private network assignment. For class B, this range is **172.16.0.0** to **172.31.255.255**. For class C, the range of **192.168.0.0** to **192.168.255.255** is reserved for private usage.
+
 
 The process of dividing a network into smaller network sections is called subnetting.
 
