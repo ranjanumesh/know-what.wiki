@@ -64,3 +64,23 @@ As we described above, the network portion for class C addresses is the first 3 
 `1111 1111 - 1111 1111 - 1111 1111 - 0000 0000`
 
 This can be written in the normal IPv4 format as `255.255.255.0`
+
+We determine the network portion of the address by applying a bitwise AND operation to between the address and the netmask. A bitwise AND operation will save the networking portion of the address and discard the host portion. The result of this on our above example that represents our network is:
+
+`1100 0000 - 1010 1000 - 0000 0000 - 0000 0000`
+
+This can be expressed as `192.168.0.0`. The host specification is then the difference between these original value and the host portion. In our case, the host is `0000 1111` or `15`.
+
+The idea of subnetting is to take a portion of the host space of an address, and use it as an additional networking specification to divide the address space again.
+
+For instance, a netmask of 255.255.255.0 as we saw above leaves us with 254 hosts in the network (you cannot end in 0 or 255 because these are reserved). If we wanted to divide this into two subnetworks, we could use one bit of the conventional host portion of the address as the subnet mask.
+
+We can use the first bit of our host to designate a subnetwork. We can do this by adjusting the subnet mask from this:
+
+`1111 1111 - 1111 1111 - 1111 1111 - 1000 0000`
+
+In traditional IPv4 notation, this would be expressed as `192.168.0.128`. What we have done here is to designate the first bit of the last octet as significant in addressing the network. This effectively produces two subnetworks. The first subnetwork is from `192.168.0.1` to `192.168.0.127`. The second subnetwork contains the hosts `192.168.0.129` to `192.168.0.255`. Traditionally, the subnet itself must not be used as an address.
+
+If we use more bits out of the host space for networking, we can get more and more subnetworks.
+
+**Classless Inter-Domain Routing (CIDR) Notation**
