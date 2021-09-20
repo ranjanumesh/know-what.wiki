@@ -1,1 +1,1 @@
-Learn - Remember - Apply - Innvoate
+Learn - Remember - Apply - Innovate
