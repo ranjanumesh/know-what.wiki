@@ -11,7 +11,7 @@ IP addresses allow network resources to be reached through a network interface. 
 
 ## Classful Network Architecture vs Classless Inter-Domain Routing
 
-**Classful Network Architecture**
+## Classful Network Architecture
 
 IPv4 addresses were traditionally divided into five different “classes”, named A through E, meant to differentiate segments of the available addressable IPv4 space. These are defined by the first four bits of each address. You can identify what class an IP address belongs to by looking at these bits.
 
@@ -83,4 +83,4 @@ In traditional IPv4 notation, this would be expressed as `192.168.0.128`. What w
 
 If we use more bits out of the host space for networking, we can get more and more subnetworks.
 
-**Classless Inter-Domain Routing (CIDR) Notation**
+## Classless Inter-Domain Routing (CIDR) Notation
