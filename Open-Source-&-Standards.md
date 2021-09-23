@@ -6,8 +6,13 @@
 
 # Open Source
 [Open Source Initiative](https://opensource.org/)
-1. Apache Spark
+* Apache Spark - Analytics engine for large-scale data processing
+* Apache Pig - is an abstraction over MapReduce. It is a tool/platform which is used to analyze larger sets of data representing them as data flows
+* Apache Kafka - is an open-source distributed event streaming platform
 
+## Programming Language
+* Scala - Functional (Imperative), Object-oriented
+* Python - Procedural (Imperative), high-level general-purpose
 
 ## Licenses
 1. Berkeley Source Distribution (BSD) licenses are a low restriction type of license for open source software that does not put requirements on redistribution. As a low restriction and requirement license type, BSD licenses are used for the distribution of many freeware, shareware and open source software.
