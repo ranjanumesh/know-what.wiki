@@ -2,12 +2,17 @@
 [Standards Organization](https://en.wikipedia.org/wiki/Standards_organization)
 
 [Open Standards](https://en.wikipedia.org/wiki/Open_standard)
+1. Parquet
 
 # Open Source
 [Open Source Initiative](https://opensource.org/)
+1. Apache Spark
+
 
 ## Licenses
-Berkeley Source Distribution (BSD) licenses are a low restriction type of license for open source software that does not put requirements on redistribution. As a low restriction and requirement license type, BSD licenses are used for the distribution of many freeware, shareware and open source software.
+* Berkeley Source Distribution (BSD) licenses are a low restriction type of license for open source software that does not put requirements on redistribution. As a low restriction and requirement license type, BSD licenses are used for the distribution of many freeware, shareware and open source software.
+
+* Apache License is a permissive free software license written by the Apache Software Foundation.
 
 > References
 * [Open Source Definition](https://opensource.org/docs/osd)
