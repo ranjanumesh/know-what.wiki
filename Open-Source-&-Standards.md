@@ -7,10 +7,6 @@
 # Open Source
 [Open Source Initiative](https://opensource.org/)
 [Open Source Definition](https://opensource.org/docs/osd)
-* Apache Spark - Analytics engine for large-scale data processing
-* Apache Pig - is an abstraction over MapReduce. It is a tool/platform which is used to analyze larger sets of data representing them as data flows
-* Apache Kafka - is an open-source distributed event streaming platform
-
 ## Programming Language
 * Scala - Functional (Imperative), Object-oriented
 * Python - Procedural (Imperative), high-level general-purpose
@@ -23,11 +19,15 @@
 > References
 * [Licenses by Name](https://opensource.org/licenses/alphabetical)
 
-## Software
+## Software/Tools
 ### Text & Source Code Editor 
-1. Notepad ++  (License - GPL-3.0)
-2. Visual Studio Code 👍  (License - MIT License, Binaries built by Microsoft: Proprietary software)
+* Notepad ++  (License - GPL-3.0)
+* Visual Studio Code 👍  (License - MIT License, Binaries built by Microsoft: Proprietary software)
 
+### Analytics
+* Apache Spark - Analytics engine for large-scale data processing
+* Apache Pig - is an abstraction over MapReduce. It is a tool/platform which is used to analyze larger sets of data representing them as data flows
+* Apache Kafka - is an open-source distributed event streaming platform
 
 ## Library
 ### Data Visualization
