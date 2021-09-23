@@ -6,6 +6,7 @@
 
 # Open Source
 [Open Source Initiative](https://opensource.org/)
+[Open Source Definition](https://opensource.org/docs/osd)
 * Apache Spark - Analytics engine for large-scale data processing
 * Apache Pig - is an abstraction over MapReduce. It is a tool/platform which is used to analyze larger sets of data representing them as data flows
 * Apache Kafka - is an open-source distributed event streaming platform
@@ -20,7 +21,6 @@
 2. Apache License is a permissive free software license written by the Apache Software Foundation.
 
 > References
-* [Open Source Definition](https://opensource.org/docs/osd)
 * [Licenses by Name](https://opensource.org/licenses/alphabetical)
 
 ## Software
